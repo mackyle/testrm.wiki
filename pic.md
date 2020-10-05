@@ -13,3 +13,5 @@
 [[ img.png ]]
 
 [[ img.png | float ]]
+
+[[ im g.png ]]
