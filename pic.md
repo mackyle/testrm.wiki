@@ -9,3 +9,7 @@
 
 
 [[image|img.png]]
+
+[[ img.png ]]
+
+[[ img.png | float ]]
