@@ -30,3 +30,4 @@
 [[https://git.kernel.org/pub/scm/git/git.git/plain/t/test-binary-1.png|alt=text]]
 
 [[https://git.kernel.org/pub/scm/git/git.git/plain/t/test-binary-3.png]]
+[[https://git.kernel.org/pub/scm/git/git.git/plain/t/test-binary-3.png?]]
