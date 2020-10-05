@@ -24,3 +24,7 @@
 [[.png]]
 [[å≈.png]]
 [[x.png]]
+
+[[https://git.kernel.org/pub/scm/git/git.git/plain/t/test-binary-1.png]]
+[[text|https://git.kernel.org/pub/scm/git/git.git/plain/t/test-binary-1.png]]
+[[https://git.kernel.org/pub/scm/git/git.git/plain/t/test-binary-1.png|alt=text]]
