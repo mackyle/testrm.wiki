@@ -20,3 +20,6 @@
 [[img.png?w=130]]
 [[img.png?w=130#frag]]
 [[img.png#]]
+
+[[.png]]
+[[å≈.png]]
