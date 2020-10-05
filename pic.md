@@ -15,3 +15,6 @@
 [[ img.png | float ]]
 
 [[ im g.png ]]
+
+[[img.png?w=130]]
+[[img.png?w=130#frag]]
